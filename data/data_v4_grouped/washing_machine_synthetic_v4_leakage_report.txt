@@ -1,0 +1,83 @@
+== train ==
+rows: 24000
+unique_inputs: 24000
+unique_outputs: 6942
+semantic_scenarios_available_to_split: 7201
+intent_counts:
+  START_CYCLE: 23782
+  SELECT_PROGRAM: 44
+  SET_SOAK: 26
+  ENABLE_OPTION: 24
+  SET_WASH_DURATION: 23
+  SET_SPIN_SPEED: 22
+  SET_DRY: 15
+  SET_TEMPERATURE: 15
+  DISABLE_OPTION: 14
+  SET_WATER_LEVEL: 10
+  SET_RINSE: 9
+  QUERY_STATUS: 4
+  PAUSE: 3
+  STOP: 3
+  QUERY_REMAINING_TIME: 2
+  QUERY_PROGRAM: 2
+  CANCEL: 1
+  RESUME: 1
+
+== validation ==
+rows: 3000
+unique_inputs: 3000
+unique_outputs: 873
+semantic_scenarios_available_to_split: 906
+intent_counts:
+  START_CYCLE: 2960
+  SET_DRY: 7
+  SET_WATER_LEVEL: 5
+  SET_SPIN_SPEED: 4
+  SET_WASH_DURATION: 3
+  SET_TEMPERATURE: 3
+  RESUME: 3
+  STOP: 3
+  CANCEL: 3
+  QUERY_REMAINING_TIME: 3
+  QUERY_STATUS: 2
+  QUERY_PROGRAM: 2
+  PAUSE: 2
+
+== test ==
+rows: 3000
+unique_inputs: 3000
+unique_outputs: 862
+semantic_scenarios_available_to_split: 907
+intent_counts:
+  START_CYCLE: 2939
+  SELECT_PROGRAM: 11
+  SET_WASH_DURATION: 9
+  STOP: 5
+  QUERY_STATUS: 5
+  RESUME: 4
+  CANCEL: 4
+  QUERY_REMAINING_TIME: 4
+  SET_DRY: 4
+  SET_SPIN_SPEED: 3
+  PAUSE: 3
+  QUERY_PROGRAM: 3
+  SET_SOAK: 2
+  SET_TEMPERATURE: 2
+  DISABLE_OPTION: 2
+
+== leakage_checks ==
+train vs validation exact_input_overlap: 0
+train vs validation exact_output_overlap_all: 7
+train vs validation exact_output_overlap_slotted_only: 0
+train vs validation semantic_signature_overlap_all: 7
+train vs test exact_input_overlap: 0
+train vs test exact_output_overlap_all: 7
+train vs test exact_output_overlap_slotted_only: 0
+train vs test semantic_signature_overlap_all: 7
+validation vs test exact_input_overlap: 0
+validation vs test exact_output_overlap_all: 7
+validation vs test exact_output_overlap_slotted_only: 0
+validation vs test semantic_signature_overlap_all: 7
+
+Note: atomic intents such as PAUSE and QUERY_STATUS have only one correct JSON output.
+They intentionally appear in every split, but each split uses a separate language/template family.

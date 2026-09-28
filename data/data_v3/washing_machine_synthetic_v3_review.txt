@@ -1,0 +1,169 @@
+== train ==
+rows: 24000
+unique_inputs: 24000
+unique_outputs: 5218
+intent_counts:
+  START_CYCLE: 9728
+  SELECT_PROGRAM: 1735
+  SET_TEMPERATURE: 1580
+  SET_SPIN_SPEED: 1499
+  SET_WASH_DURATION: 1327
+  DISABLE_OPTION: 1088
+  ENABLE_OPTION: 1037
+  SET_WATER_LEVEL: 1026
+  SET_SOAK: 731
+  SET_RINSE: 702
+  SET_DRY: 690
+  CANCEL: 489
+  RESUME: 466
+  PAUSE: 450
+  STOP: 435
+  QUERY_STATUS: 371
+  QUERY_REMAINING_TIME: 341
+  QUERY_PROGRAM: 305
+field_coverage:
+  constraints.cleaning_priority: 1873
+  constraints.fabric_care_priority: 675
+  constraints.time_priority: 748
+  disabled_options: 1088
+  dry: 1707
+  dry_duration: 867
+  dry_source: 1707
+  load_type: 2583
+  load_type_source: 2583
+  options: 3328
+  program_concept: 7615
+  program_source: 7615
+  rinse_count: 702
+  soak: 1042
+  soak_duration: 593
+  soak_source: 1042
+  soil_level: 2299
+  soil_level_source: 2299
+  spin_speed: 3897
+  spin_speed_constraint: 1308
+  spin_speed_source: 3897
+  stain_type: 1179
+  stain_type_source: 1179
+  temperature: 5018
+  temperature_constraint: 753
+  temperature_source: 5018
+  wash_duration: 2856
+  wash_duration_source: 2856
+  water_level: 2508
+  water_level_source: 2508
+
+== validation ==
+rows: 3000
+unique_inputs: 3000
+unique_outputs: 1061
+intent_counts:
+  START_CYCLE: 1344
+  SELECT_PROGRAM: 262
+  SET_TEMPERATURE: 200
+  SET_SPIN_SPEED: 186
+  SET_WASH_DURATION: 155
+  ENABLE_OPTION: 146
+  DISABLE_OPTION: 145
+  SET_WATER_LEVEL: 131
+  SET_RINSE: 86
+  SET_DRY: 56
+  CANCEL: 51
+  RESUME: 48
+  PAUSE: 42
+  SET_SOAK: 42
+  STOP: 35
+  QUERY_REMAINING_TIME: 32
+  QUERY_STATUS: 21
+  QUERY_PROGRAM: 18
+field_coverage:
+  constraints.cleaning_priority: 261
+  constraints.fabric_care_priority: 91
+  constraints.time_priority: 86
+  disabled_options: 145
+  dry: 202
+  dry_duration: 94
+  dry_source: 202
+  load_type: 344
+  load_type_source: 344
+  options: 472
+  program_concept: 1085
+  program_source: 1085
+  rinse_count: 86
+  soak: 92
+  soak_duration: 56
+  soak_source: 92
+  soil_level: 316
+  soil_level_source: 316
+  spin_speed: 528
+  spin_speed_constraint: 164
+  spin_speed_source: 528
+  stain_type: 161
+  stain_type_source: 161
+  temperature: 701
+  temperature_constraint: 100
+  temperature_source: 701
+  wash_duration: 363
+  wash_duration_source: 363
+  water_level: 344
+  water_level_source: 344
+
+== test ==
+rows: 3000
+unique_inputs: 3000
+unique_outputs: 1069
+intent_counts:
+  START_CYCLE: 1367
+  SELECT_PROGRAM: 267
+  SET_TEMPERATURE: 190
+  SET_SPIN_SPEED: 189
+  SET_WATER_LEVEL: 170
+  DISABLE_OPTION: 145
+  SET_WASH_DURATION: 136
+  ENABLE_OPTION: 122
+  SET_RINSE: 75
+  SET_SOAK: 51
+  STOP: 47
+  PAUSE: 43
+  RESUME: 42
+  CANCEL: 40
+  SET_DRY: 40
+  QUERY_REMAINING_TIME: 26
+  QUERY_PROGRAM: 25
+  QUERY_STATUS: 25
+field_coverage:
+  constraints.cleaning_priority: 268
+  constraints.fabric_care_priority: 118
+  constraints.time_priority: 100
+  disabled_options: 145
+  dry: 184
+  dry_duration: 84
+  dry_source: 184
+  load_type: 361
+  load_type_source: 361
+  options: 441
+  program_concept: 1101
+  program_source: 1101
+  rinse_count: 75
+  soak: 96
+  soak_duration: 57
+  soak_source: 96
+  soil_level: 303
+  soil_level_source: 303
+  spin_speed: 559
+  spin_speed_constraint: 177
+  spin_speed_source: 559
+  stain_type: 176
+  stain_type_source: 176
+  temperature: 731
+  temperature_constraint: 83
+  temperature_source: 731
+  wash_duration: 362
+  wash_duration_source: 362
+  water_level: 371
+  water_level_source: 371
+
+== cross_split_exact_overlap ==
+train vs validation: 0
+train vs test: 0
+validation vs test: 0
