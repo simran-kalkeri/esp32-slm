@@ -54,11 +54,6 @@ MACHINE-SPECIFIC COMMAND
 HARDWARE INTERFACE → MACHINE
 ```
 
-### ✍️ Author
-
-Built by **Simran** as an embedded AI research project targeting the Havells appliance ecosystem.
-GitHub: [@01fe23bci087](https://github.com/01fe23bci087)
-
 
 ## 🚀 Project Phases
 
