@@ -1,0 +1,30 @@
+# ESP32 BERT-Tiny Inference — sdkconfig.defaults
+# ─────────────────────────────────────────────────────────────────────
+# Apply these settings with: idf.py menuconfig
+# Or simply copy as sdkconfig.defaults in project root
+# Then run: idf.py set-target esp32 && idf.py build
+
+# ── Flash Size (CRITICAL: expand from 2MB to 4MB to fit INT4 model) ──
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
+
+# ── CPU Frequency: max out at 240 MHz for faster inference ────────────
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ=240
+
+# ── FreeRTOS tick rate ────────────────────────────────────────────────
+CONFIG_FREERTOS_HZ=1000
+
+# ── Stack size for main task ──────────────────────────────────────────
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# ── Disable WiFi and BT to save RAM during inference ─────────────────
+# (enable these if you need OTA or remote input later)
+# CONFIG_ESP_WIFI_ENABLED=n
+# CONFIG_BT_ENABLED=n
+
+# ── Newlib nano formatting (saves ~5 KB) ──────────────────────────────
+CONFIG_NEWLIB_NANO_FORMAT=y
+
+# ── Log level: reduce in production ──────────────────────────────────
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y

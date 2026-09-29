@@ -1,6 +1,6 @@
 # ESP32 Embedded SLM Project — Complete Progress & Handoff Context
 
-## 1. Project Goal
+## 1. Project GoaL
 
 The project is investigating whether a genuinely useful small Transformer/SLM-style model can run on a highly resource-constrained ESP32.
 
