@@ -1,0 +1,141 @@
+{
+  "tokenizer_sha256": "c3bbeac7c7669ec478d44bac871031a47b39935533558d252d5b7699e7d4d457",
+  "case_fixture": "tokenizer_parity_golden.json",
+  "contract": {
+    "inputs": [
+      {
+        "name": "input_ids",
+        "dtype": "INT64",
+        "shape": [
+          1,
+          96
+        ],
+        "layout": "row_major",
+        "strides": [
+          96,
+          1
+        ]
+      },
+      {
+        "name": "attention_mask",
+        "dtype": "INT64",
+        "shape": [
+          1,
+          96
+        ],
+        "layout": "row_major",
+        "strides": [
+          96,
+          1
+        ]
+      }
+    ],
+    "contiguous": true
+  },
+  "cases": [
+    {
+      "id": "ordinary_english",
+      "source_case": "ordinary_english"
+    },
+    {
+      "id": "accented_text",
+      "source_case": "accented_text"
+    },
+    {
+      "id": "cjk_ideographs",
+      "source_case": "cjk_ideographs"
+    },
+    {
+      "id": "punctuation",
+      "source_case": "punctuation"
+    },
+    {
+      "id": "control_characters",
+      "source_case": "control_characters"
+    },
+    {
+      "id": "unknown_wordpieces",
+      "source_case": "unknown_wordpieces"
+    },
+    {
+      "id": "unsegmentable_unicode",
+      "source_case": "unsegmentable_unicode"
+    },
+    {
+      "id": "compound_instruction",
+      "source_case": "compound_instruction"
+    },
+    {
+      "id": "empty_input",
+      "source_case": "empty_input"
+    },
+    {
+      "id": "truncation_padding_93",
+      "source_case": "truncation_padding_93"
+    },
+    {
+      "id": "truncation_exact_94",
+      "source_case": "truncation_exact_94"
+    },
+    {
+      "id": "truncation_over_95",
+      "source_case": "truncation_over_95"
+    },
+    {
+      "id": "truncation_long_110",
+      "source_case": "truncation_long_110"
+    },
+    {
+      "id": "word_limit_99",
+      "source_case": "word_limit_99"
+    },
+    {
+      "id": "word_limit_100",
+      "source_case": "word_limit_100"
+    },
+    {
+      "id": "word_limit_101",
+      "source_case": "word_limit_101"
+    },
+    {
+      "id": "literal_pad",
+      "source_case": "literal_pad"
+    },
+    {
+      "id": "literal_unk",
+      "source_case": "literal_unk"
+    },
+    {
+      "id": "literal_cls",
+      "source_case": "literal_cls"
+    },
+    {
+      "id": "literal_sep",
+      "source_case": "literal_sep"
+    },
+    {
+      "id": "literal_mask",
+      "source_case": "literal_mask"
+    },
+    {
+      "id": "added_token_case_sensitive",
+      "source_case": "added_token_case_sensitive"
+    },
+    {
+      "id": "embedded_special",
+      "source_case": "embedded_special"
+    },
+    {
+      "id": "repeated_specials",
+      "source_case": "repeated_specials"
+    },
+    {
+      "id": "punctuation_specials",
+      "source_case": "punctuation_specials"
+    },
+    {
+      "id": "unicode_adjacent_special",
+      "source_case": "unicode_adjacent_special"
+    }
+  ]
+}

@@ -197,6 +197,14 @@ esp32-slm/
 7. **Fine-tune** bert-tiny + classification head on v5 dataset
 8. **Distill** the fine-tuned model if needed to fit tighter memory constraints
 
+## Browser AI Studio — Experiment 3D.6 Approach 2
+
+The repository also contains the browser-based ESP32 AI Studio in [`esp32_ai_studio/`](esp32_ai_studio/). It provides a development interface for the encoder-based washing-machine pipeline: WordPiece tokenization, 31-head ONNX inference, output decoding, clause-aware rules, candidate resolution, the execution safety gate, diagnostics, and optional Web Serial communication with compatible firmware.
+
+The Studio is a reference and diagnostic app. Its browser-side accepted proposal does not authorize hardware by itself; connected firmware must independently validate commands, current state and physical interlocks. The checked-in Studio code labels ESP32 compatibility as unverified until the matching model runtime and target hardware are validated.
+
+To run the app, follow [`esp32_ai_studio/README.md`](esp32_ai_studio/README.md). Model weights are selected by the user and are not included in that app directory.
+
 
 ## 📄 License
 
